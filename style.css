@@ -8,9 +8,9 @@
   --text: #e8eef5;
   --text-muted: #98a2b1;
   --text-faint: #6b7480;
-  --accent: #6aa9ff;
-  --accent-hover: #8dbdff;
-  --accent-soft: rgba(106, 169, 255, 0.14);
+  --accent: #14b8a6;
+  --accent-hover: #2dd4bf;
+  --accent-soft: rgba(20, 184, 166, 0.14);
   --correct: #4ade80;
   --correct-bg: rgba(74, 222, 128, 0.10);
   --correct-border: rgba(74, 222, 128, 0.45);
@@ -19,7 +19,7 @@
   --incorrect-border: rgba(248, 113, 113, 0.45);
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
   --shadow-md: 0 4px 14px rgba(0, 0, 0, 0.35);
-  --shadow-glow: 0 0 0 3px rgba(106, 169, 255, 0.18);
+  --shadow-glow: 0 0 0 3px rgba(20, 184, 166, 0.18);
   --radius: 10px;
   --radius-sm: 6px;
   --ease: cubic-bezier(0.4, 0, 0.2, 1);
@@ -623,7 +623,7 @@ button { font-family: inherit; }
 .btn:hover {
   filter: brightness(1.08);
   transform: translateY(-1px);
-  box-shadow: 0 4px 12px rgba(106, 169, 255, 0.25);
+  box-shadow: 0 4px 12px rgba(20, 184, 166, 0.25);
 }
 .btn:active { transform: translateY(0); }
 .btn:disabled { opacity: 0.45; cursor: not-allowed; transform: none; box-shadow: none; }
@@ -1020,25 +1020,7 @@ a.brick-start-btn:hover {
 }
 
 
-/* ===== Active Transport branding (Secondary Active Transport) ===== */
-@keyframes atmRot{0%,2%{transform:rotate(0deg)}7%{transform:rotate(90deg)}10%{transform:rotate(90deg)}14%,35%{transform:rotate(120deg)}40%{transform:rotate(210deg)}43%{transform:rotate(210deg)}47%,68%{transform:rotate(240deg)}73%{transform:rotate(330deg)}76%{transform:rotate(330deg)}80%,100%{transform:rotate(360deg)}}
-@keyframes atmSub{0%{transform:translate(0,0);opacity:0;fill:#38bdf8}6%{transform:translate(0,-2px);opacity:1;fill:#38bdf8}24%{transform:translate(0,-10px);opacity:1;fill:#38bdf8}28%{transform:translate(0,-16px);opacity:0;fill:#38bdf8}44%{transform:translate(0,-46px);opacity:0;fill:#38bdf8}50%{transform:translate(0,-58px);opacity:0;fill:#f97316}55%{transform:translate(0,-66px);opacity:0;fill:#f97316}59%{transform:translate(0,-72px);opacity:1;fill:#f97316}72%{transform:translate(8px,-88px);opacity:1;fill:#f97316}86%{transform:translate(18px,-102px);opacity:1;fill:#f97316}100%{transform:translate(26px,-116px) scale(.8);opacity:0;fill:#f97316}}
-.atm-head{transform-box:view-box;transform-origin:60px 35.75px;animation:atmRot 3.6s infinite}
-.atm-sub{fill:#38bdf8;transform-box:fill-box;transform-origin:center;animation:atmSub 3.6s linear infinite}
-@media (prefers-reduced-motion:reduce){.atm-head{animation:none}
-.atm-sub{animation:none;transform:translateY(-6px);opacity:1}}
-.at-logo { display:inline-block; width:30px; height:28px; flex-shrink:0; }
-.at-badge .at-logo { width:23.6px; height:22px; }
-.at-word { background:linear-gradient(135deg,#38bdf8,#22d3ee 45%,#2dd4bf); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; font-weight:800; letter-spacing:-.02em; }
-.at-badge { position:fixed; left:16px; bottom:16px; z-index:50; display:flex; align-items:center; gap:8px; padding:7px 12px 7px 9px; border-radius:999px; background:rgba(15,23,42,.92); border:1px solid #334155; text-decoration:none; backdrop-filter:blur(6px); box-shadow:0 4px 14px rgba(0,0,0,.35); transition:transform .15s ease, box-shadow .15s ease; }
-.at-badge:hover { transform:translateY(-1px); box-shadow:0 6px 20px rgba(34,211,238,.18); }
-.at-badge .t { display:flex; flex-direction:column; line-height:1.05; }
-.at-badge .t small { font-size:.62rem; color:#64748b; }
-.at-card { display:flex; align-items:center; gap:16px; margin:0 0 24px; padding:16px 18px; border-radius:16px; text-decoration:none; background:linear-gradient(135deg,rgba(34,211,238,.08),rgba(45,212,191,.05)); border:1px solid #1e3a44; }
-.at-card .at-cta { flex-shrink:0; white-space:nowrap; padding:9px 16px; border-radius:10px; font-size:.85rem; font-weight:600; color:#0f172a; background:linear-gradient(135deg,#38bdf8,#2dd4bf); transition:transform .15s ease; }
-.at-card:hover .at-cta { transform:translateY(-1px); }
-.at-card p { margin:4px 0 0; font-size:.86rem; color:#94a3b8; line-height:1.45; }
-@media (max-width:640px){ .at-card{flex-direction:column;align-items:flex-start} .at-badge .t{display:none} }
+/* Active Transport branding: header, promo card and corner badge come from at-tools.css / at-header.js. */
 
 /* Week / Session headers in the brick grid (class schedule order) */
 .grid-week { grid-column: 1 / -1; margin-top: 18px; padding: 10px 14px; border-radius: 10px;
